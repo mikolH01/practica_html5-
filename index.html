@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 Web App - Guía Completa</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="img/html5-logo.png" alt="Logo HTML5">
+            <div>
+                <h1>HTML5</h1>
+                <p>El estándar de oro de la Web Moderna</p>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#que-es">¿Qué es?</a>
+            <a href="#estructura">Estructura</a>
+            <a href="#etiquetas">Etiquetas</a>
+            <a href="#semantica">Semántica</a>
+            <a href="#formularios">Formularios</a>
+            <a href="#multimedia">Multimedia</a>
+            <a href="#conclusion">Conclusión</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-texto">
+                <span class="badge">Práctica Profesional de Desarrollo</span>
+                <h2>Dominando HTML5 desde cero</h2>
+                <p>
+                    HTML5 no es solo una actualización; es una plataforma completa que permite crear aplicaciones 
+                    web robustas, interactivas y accesibles. En esta guía exploraremos desde la sintaxis básica 
+                    hasta las nuevas etiquetas multimedia y semánticas.
+                </p>
+                <a href="#que-es" class="btn">Explorar Contenido</a>
+            </div>
+            <div class="hero-imagen"></div>
+        </section>
+
+        <section id="que-es" class="seccion">
+            <article class="card">
+                <h2>¿Qué es realmente HTML5?</h2>
+                <img src="img/html5-logo.png" alt="Logo HTML5">
+                <p>
+                    <strong>HyperText Markup Language, versión 5</strong>, es la quinta revisión importante del lenguaje 
+                    de marcado básico de la World Wide Web. A diferencia de versiones anteriores, HTML5 reduce la 
+                    dependencia de plugins externos (como Flash) y proporciona una estructura más clara para los 
+                    buscadores y dispositivos de asistencia.
+                </p>
+                <p>
+                    Su fuerza reside en la combinación de tres tecnologías: <strong>HTML</strong> (estructura), 
+                    <strong>CSS</strong> (presentación) y <strong>JavaScript</strong> (interactividad).
+                </p>
+            </article>
+        </section>
+
+        <section id="estructura" class="seccion">
+            <article class="card">
+                <h2>Estructura Técnica y Jerarquía</h2>
+                <img src="img/estructura.png" alt="Estructura HTML5">
+                <div class="codigo">
+                    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Título de la pestaña&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- El contenido visible va aquí --&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+                    </pre>
+                </div>
+                <p>
+                    Cada parte tiene un propósito vital:
+                </p>
+                <ul>
+                    <li><strong>DOCTYPE:</strong> Informa al navegador que el documento es HTML5 moderno.</li>
+                    <li><strong>HTML:</strong> Es la raíz (root) que envuelve todo el documento.</li>
+                    <li><strong>HEAD:</strong> El "cerebro" invisible. Contiene metadatos, enlaces a CSS y el título.</li>
+                    <li><strong>BODY:</strong> El cuerpo visible. Aquí reside todo lo que el usuario ve e interactúa.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="etiquetas" class="seccion">
+            <article class="card">
+                <h2>Etiquetas de Contenido Esenciales</h2>
+                <img src="img/etiquetas.png" alt="Etiquetas HTML5">
+                <div class="grid">
+                    <div class="mini-card">
+                        <h3>h1 - h6</h3>
+                        <p>Definen la jerarquía de importancia. H1 es el título principal y solo debe haber uno por página.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>p</h3>
+                        <p>Etiqueta de bloque para párrafos. Automáticamente añade un espacio antes y después del texto.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>img</h3>
+                        <p>Inserta recursos visuales. Requiere el atributo <em>src</em> (ruta) y <em>alt</em> (descripción).</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>a</h3>
+                        <p>Crea hipervínculos. El atributo <em>href</em> es el que define el destino del enlace.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>button</h3>
+                        <p>Define un botón clickeable. Es esencial para formularios y ejecución de scripts.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>ul / ol / li</h3>
+                        <p>Organizan información en listas con viñetas (ul) o listas numeradas (ol).</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="semantica" class="seccion">
+            <article class="card">
+                <h2>La Revolución de la Semántica</h2>
+                <img src="img/semantica.png" alt="HTML5 semántico">
+                <p>
+                    La semántica permite que el código "tenga sentido" tanto para humanos como para máquinas (Google, lectores de pantalla).
+                </p>
+                <div class="grid">
+                    <div class="mini-card">
+                        <h3>header</h3>
+                        <p>Zona superior que suele contener el logo, nombre del sitio y navegación principal.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>nav</h3>
+                        <p>Sección dedicada exclusivamente a los bloques de enlaces de navegación del sitio.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>main</h3>
+                        <p>Representa el contenido central único de la página. No debe repetirse en otras páginas.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>section</h3>
+                        <p>Define secciones genéricas que contienen un tema común, normalmente con su propio título.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>article</h3>
+                        <p>Contenido que puede distribuirse de forma independiente, como un post o una noticia.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>footer</h3>
+                        <p>Contiene información de contacto, derechos de autor o enlaces a redes sociales.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="formularios" class="seccion">
+            <article class="card">
+                <h2>Interactividad con Formularios</h2>
+                <img src="img/formularios.png" alt="Formularios HTML5">
+                <p>
+                    HTML5 introdujo nuevos tipos de entrada (email, date, range) que validan los datos automáticamente 
+                    sin necesidad de JavaScript complejo. Es la vía principal para recibir feedback del usuario.
+                </p>
+
+                <form class="demo-form">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" placeholder="usuario@dominio.com" required>
+
+                    <label for="comentario">Mensaje o Consulta:</label>
+                    <textarea id="comentario" rows="4" placeholder="¿En qué podemos ayudarte?"></textarea>
+
+                    <button type="submit">Enviar Información</button>
+                </form>
+            </article>
+        </section>
+
+        <section id="multimedia" class="seccion">
+            <article class="card">
+                <h2>Multimedia Nativa y Accesible</h2>
+                <p>
+                    Antes de HTML5, ver un video requería instalar software extra. Ahora, el navegador maneja 
+                    directamente los códecs de video y audio, mejorando el rendimiento y la seguridad.
+                </p>
+                <div class="grid">
+                    <div class="mini-card">
+                        <h3>Video Nativo</h3>
+                        <p>Usa <em>controls</em> para dar al usuario el poder de pausar y ajustar el volumen.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>Audio</h3>
+                        <p>Ideal para podcasts o música de fondo, compatible con formatos como MP3 y OGG.</p>
+                    </div>
+                    <div class="mini-card">
+                        <h3>Atributo Alt</h3>
+                        <p>Fundamental para la accesibilidad; permite que personas invidentes "escuchen" la imagen.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; text-align: center;">
+                    <video controls width="100%" style="max-width: 450px; border-radius: 12px; border: 2px solid #e34f26;">
+                        <source src="video.mp4" type="video/mp4">
+                        Tu navegador no soporta la reproducción de video.
+                    </video>
+                </div>
+            </article>
+        </section>
+
+        <section id="conclusion" class="seccion">
+            <article class="card">
+                <h2>El Futuro de la Web</h2>
+                <p>
+                    Aprender HTML5 es el primer paso para convertirte en desarrollador profesional. Proporciona 
+                    la estructura necesaria para que el diseño (CSS) y la lógica (JS) funcionen correctamente. 
+                    Un código HTML limpio se traduce en una mejor posición en buscadores (SEO) y una experiencia 
+                    de usuario superior.
+                </p>
+                <p style="font-style: italic; color: #666;">
+                    ¡Felicidades por completar este recorrido por las bases del desarrollo web!
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 - Proyecto Educativo HTML5 | Creado por Miguel</p>
+    </footer>
+
+</body>
+</html>
